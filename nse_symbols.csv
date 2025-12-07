@@ -1,0 +1,290 @@
+Exchange,Symbol,Company Name,Industry,Series
+NSE,RELIANCE,Reliance Industries Ltd.,Refineries,EQ
+NSE,TCS,Tata Consultancy Services Ltd.,IT - Software,EQ
+NSE,HDFCBANK,HDFC Bank Ltd.,Banks,EQ
+NSE,INFY,Infosys Ltd.,IT - Software,EQ
+NSE,ICICIBANK,ICICI Bank Ltd.,Banks,EQ
+NSE,HINDUNILVR,Hindustan Unilever Ltd.,Diversified FMCG,EQ
+NSE,SBIN,State Bank of India,Banks,EQ
+NSE,BHARTIARTL,Bharti Airtel Ltd.,Telecom - Services,EQ
+NSE,ITC,ITC Ltd.,Diversified FMCG,EQ
+NSE,KOTAKBANK,Kotak Mahindra Bank Ltd.,Banks,EQ
+NSE,LT,Larsen & Toubro Ltd.,Construction,EQ
+NSE,AXISBANK,Axis Bank Ltd.,Banks,EQ
+NSE,BAJFINANCE,Bajaj Finance Ltd.,Finance,EQ
+NSE,ASIANPAINT,Asian Paints Ltd.,Paints,EQ
+NSE,MARUTI,Maruti Suzuki India Ltd.,Automobiles,EQ
+NSE,WIPRO,Wipro Ltd.,IT - Software,EQ
+NSE,TITAN,Titan Company Ltd.,Gems Jewellery And Watches,EQ
+NSE,ULTRACEMCO,UltraTech Cement Ltd.,Cement,EQ
+NSE,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Pharmaceuticals,EQ
+NSE,NESTLEIND,Nestle India Ltd.,Diversified FMCG,EQ
+NSE,HCLTECH,HCL Technologies Ltd.,IT - Software,EQ
+NSE,TECHM,Tech Mahindra Ltd.,IT - Software,EQ
+NSE,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Exploration,EQ
+NSE,TATAMOTORS,Tata Motors Ltd.,Automobiles,EQ
+NSE,BAJAJFINSV,Bajaj Finserv Ltd.,Finance,EQ
+NSE,POWERGRID,Power Grid Corporation of India Ltd.,Power Distribution,EQ
+NSE,NTPC,NTPC Ltd.,Power Generation,EQ
+NSE,TATASTEEL,Tata Steel Ltd.,Iron & Steel,EQ
+NSE,JSWSTEEL,JSW Steel Ltd.,Iron & Steel,EQ
+NSE,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Port & Port services,EQ
+NSE,DIVISLAB,Divi's Laboratories Ltd.,Pharmaceuticals,EQ
+NSE,DRREDDY,Dr. Reddy's Laboratories Ltd.,Pharmaceuticals,EQ
+NSE,GRASIM,Grasim Industries Ltd.,Cement,EQ
+NSE,BRITANNIA,Britannia Industries Ltd.,Diversified FMCG,EQ
+NSE,CIPLA,Cipla Ltd.,Pharmaceuticals,EQ
+NSE,EICHERMOT,Eicher Motors Ltd.,Automobiles,EQ
+NSE,HEROMOTOCO,Hero MotoCorp Ltd.,Automobiles,EQ
+NSE,INDUSINDBK,IndusInd Bank Ltd.,Banks,EQ
+NSE,COALINDIA,Coal India Ltd.,Mining,EQ
+NSE,SHREECEM,Shree Cement Ltd.,Cement,EQ
+NSE,BPCL,Bharat Petroleum Corporation Ltd.,Refineries,EQ
+NSE,IOC,Indian Oil Corporation Ltd.,Refineries,EQ
+NSE,TATACONSUM,Tata Consumer Products Ltd.,Diversified FMCG,EQ
+NSE,HINDALCO,Hindalco Industries Ltd.,Aluminium,EQ
+NSE,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,EQ
+NSE,ADANIENT,Adani Enterprises Ltd.,Trading,EQ
+NSE,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobiles,EQ
+NSE,SBILIFE,SBI Life Insurance Company Ltd.,Insurance,EQ
+NSE,HDFCLIFE,HDFC Life Insurance Company Ltd.,Insurance,EQ
+NSE,PIDILITIND,Pidilite Industries Ltd.,Chemicals,EQ
+NSE,SIEMENS,Siemens Ltd.,Heavy Electrical Equipment,EQ
+NSE,AMBUJACEM,Ambuja Cements Ltd.,Cement,EQ
+NSE,DLF,DLF Ltd.,Construction - Real Estate,EQ
+NSE,HAVELLS,Havells India Ltd.,Consumer Electronics,EQ
+NSE,DABUR,Dabur India Ltd.,Personal Care,EQ
+NSE,GODREJCP,Godrej Consumer Products Ltd.,Personal Care,EQ
+NSE,MARICO,Marico Ltd.,Personal Care,EQ
+NSE,TRENT,Trent Ltd.,Retail,EQ
+NSE,VEDL,Vedanta Ltd.,Mining,EQ
+NSE,BANKBARODA,Bank of Baroda,Banks,EQ
+NSE,PNB,Punjab National Bank,Banks,EQ
+NSE,CANBK,Canara Bank,Banks,EQ
+NSE,UNIONBANK,Union Bank of India,Banks,EQ
+NSE,IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,Transport,EQ
+NSE,TATAPOWER,Tata Power Company Ltd.,Power Generation,EQ
+NSE,PFC,Power Finance Corporation Ltd.,Finance,EQ
+NSE,RECLTD,REC Ltd.,Finance,EQ
+NSE,NMDC,NMDC Ltd.,Mining,EQ
+NSE,SAIL,Steel Authority of India Ltd.,Iron & Steel,EQ
+NSE,JINDALSTEL,Jindal Steel & Power Ltd.,Iron & Steel,EQ
+NSE,MOTHERSON,Samvardhana Motherson International Ltd.,Auto Ancillaries,EQ
+NSE,BOSCHLTD,Bosch Ltd.,Auto Ancillaries,EQ
+NSE,MUTHOOTFIN,Muthoot Finance Ltd.,Finance,EQ
+NSE,M&MFIN,Mahindra & Mahindra Financial Services Ltd.,Finance,EQ
+NSE,SHRIRAMFIN,Shriram Finance Ltd.,Finance,EQ
+NSE,LICHSGFIN,LIC Housing Finance Ltd.,Finance,EQ
+NSE,LUPIN,Lupin Ltd.,Pharmaceuticals,EQ
+NSE,BIOCON,Biocon Ltd.,Pharmaceuticals,EQ
+NSE,TORNTPHARM,Torrent Pharmaceuticals Ltd.,Pharmaceuticals,EQ
+NSE,ALKEM,Alkem Laboratories Ltd.,Pharmaceuticals,EQ
+NSE,AUROPHARMA,Aurobindo Pharma Ltd.,Pharmaceuticals,EQ
+NSE,GLENMARK,Glenmark Pharmaceuticals Ltd.,Pharmaceuticals,EQ
+NSE,ABCAPITAL,Aditya Birla Capital Ltd.,Finance,EQ
+NSE,CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,Finance,EQ
+NSE,LTIM,LTIMindtree Ltd.,IT - Software,EQ
+NSE,PERSISTENT,Persistent Systems Ltd.,IT - Software,EQ
+NSE,COFORGE,Coforge Ltd.,IT - Software,EQ
+NSE,MPHASIS,Mphasis Ltd.,IT - Software,EQ
+NSE,OFSS,Oracle Financial Services Software Ltd.,IT - Software,EQ
+NSE,TATAELXSI,Tata Elxsi Ltd.,IT - Software,EQ
+NSE,LTTS,L&T Technology Services Ltd.,IT - Software,EQ
+NSE,POLYCAB,Polycab India Ltd.,Cables,EQ
+NSE,DIXON,Dixon Technologies (India) Ltd.,Consumer Electronics,EQ
+NSE,VOLTAS,Voltas Ltd.,Consumer Electronics,EQ
+NSE,WHIRLPOOL,Whirlpool of India Ltd.,Consumer Electronics,EQ
+NSE,CROMPTON,Crompton Greaves Consumer Electricals Ltd.,Consumer Electronics,EQ
+NSE,GODREJPROP,Godrej Properties Ltd.,Construction - Real Estate,EQ
+NSE,OBEROIRLTY,Oberoi Realty Ltd.,Construction - Real Estate,EQ
+NSE,PRESTIGE,Prestige Estates Projects Ltd.,Construction - Real Estate,EQ
+NSE,BRIGADE,Brigade Enterprises Ltd.,Construction - Real Estate,EQ
+NSE,PHOENIXLTD,The Phoenix Mills Ltd.,Construction - Real Estate,EQ
+NSE,JUBLFOOD,Jubilant Foodworks Ltd.,Restaurants,EQ
+NSE,WESTLIFE,Westlife Foodworld Ltd.,Restaurants,EQ
+NSE,IEX,Indian Energy Exchange Ltd.,Trading,EQ
+NSE,ABBOTINDIA,Abbott India Ltd.,Pharmaceuticals,EQ
+NSE,COLPAL,Colgate Palmolive (India) Ltd.,Personal Care,EQ
+NSE,PGHH,Procter & Gamble Hygiene and Health Care Ltd.,Personal Care,EQ
+NSE,BALKRISIND,Balkrishna Industries Ltd.,Tyres,EQ
+NSE,MRF,MRF Ltd.,Tyres,EQ
+NSE,APOLLOTYRE,Apollo Tyres Ltd.,Tyres,EQ
+NSE,DEEPAKNTR,Deepak Nitrite Ltd.,Chemicals,EQ
+NSE,ATUL,Atul Ltd.,Chemicals,EQ
+NSE,SRF,SRF Ltd.,Chemicals,EQ
+NSE,GNFC,Gujarat Narmada Valley Fertilizers & Chemicals Ltd.,Fertilisers,EQ
+NSE,CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,Fertilisers,EQ
+NSE,COROMANDEL,Coromandel International Ltd.,Fertilisers,EQ
+NSE,UPL,UPL Ltd.,Pesticides,EQ
+NSE,PIIND,PI Industries Ltd.,Pesticides,EQ
+NSE,AARTIIND,Aarti Industries Ltd.,Chemicals,EQ
+NSE,LALPATHLAB,Dr. Lal Path Labs Ltd.,Healthcare,EQ
+NSE,METROPOLIS,Metropolis Healthcare Ltd.,Healthcare,EQ
+NSE,CONCOR,Container Corporation of India Ltd.,Transport,EQ
+NSE,BHARATFORG,Bharat Forge Ltd.,Auto Ancillaries,EQ
+NSE,EXIDEIND,Exide Industries Ltd.,Auto Ancillaries,EQ
+NSE,ESCORTS,Escorts Kubota Ltd.,Tractors,EQ
+NSE,ASHOKLEY,Ashok Leyland Ltd.,Commercial Vehicles,EQ
+NSE,FORCEMOT,Force Motors Ltd.,Commercial Vehicles,EQ
+NSE,TVSMOTOR,TVS Motor Company Ltd.,Automobiles,EQ
+NSE,BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,Finance,EQ
+NSE,MANAPPURAM,Manappuram Finance Ltd.,Finance,EQ
+NSE,INDHOTEL,The Indian Hotels Company Ltd.,Hotels,EQ
+NSE,LEMONTREE,Lemon Tree Hotels Ltd.,Hotels,EQ
+NSE,CHALET,Chalet Hotels Ltd.,Hotels,EQ
+NSE,ADANIGREEN,Adani Green Energy Ltd.,Power Generation,EQ
+NSE,ATGL,Adani Transmission Ltd.,Power Distribution,EQ
+NSE,TORNTPOWER,Torrent Power Ltd.,Power Generation,EQ
+NSE,CESC,CESC Ltd.,Power Generation,EQ
+NSE,PAGEIND,Page Industries Ltd.,Textiles,EQ
+NSE,RELAXO,Relaxo Footwears Ltd.,Footwear,EQ
+NSE,BATAINDIA,Bata India Ltd.,Footwear,EQ
+NSE,ABFRL,Aditya Birla Fashion and Retail Ltd.,Retail,EQ
+NSE,SHOPERSTOP,Shoppers Stop Ltd.,Retail,EQ
+NSE,NYKAA,FSN E-Commerce Ventures Ltd.,E-Commerce,EQ
+NSE,PAYTM,One 97 Communications Ltd.,Fintech,EQ
+NSE,POLICYBZR,PB Fintech Ltd.,Fintech,EQ
+NSE,GAIL,GAIL (India) Ltd.,Gas Distribution,EQ
+NSE,PETRONET,Petronet LNG Ltd.,Gas Distribution,EQ
+NSE,IGL,Indraprastha Gas Ltd.,Gas Distribution,EQ
+NSE,MGL,Mahanagar Gas Ltd.,Gas Distribution,EQ
+NSE,ASTRAL,Astral Ltd.,Plastic Products,EQ
+NSE,SUPREME,Supreme Industries Ltd.,Plastic Products,EQ
+NSE,KANSAINER,Kansai Nerolac Paints Ltd.,Paints,EQ
+NSE,BERGEPAINT,Berger Paints India Ltd.,Paints,EQ
+NSE,INDIAMART,Indiamart Intermesh Ltd.,E-Commerce,EQ
+NSE,JUSTDIAL,Just Dial Ltd.,E-Commerce,EQ
+NSE,INFOBEAN,Info Edge (India) Ltd.,E-Commerce,EQ
+NSE,SYNGENE,Syngene International Ltd.,Pharmaceuticals,EQ
+NSE,LAURUSLABS,Laurus Labs Ltd.,Pharmaceuticals,EQ
+NSE,GRANULES,Granules India Ltd.,Pharmaceuticals,EQ
+NSE,IPCALAB,IPCA Laboratories Ltd.,Pharmaceuticals,EQ
+NSE,NATCOPHARM,Natco Pharma Ltd.,Pharmaceuticals,EQ
+NSE,JKCEMENT,JK Cement Ltd.,Cement,EQ
+NSE,RAMCOCEM,The Ramco Cements Ltd.,Cement,EQ
+NSE,DALBHARAT,Dalmia Bharat Ltd.,Cement,EQ
+NSE,HEIDELBERG,HeidelbergCement India Ltd.,Cement,EQ
+NSE,JINDWORLD,Jindal Worldwide Ltd.,Trading,EQ
+NSE,NAVINFLUOR,Navin Fluorine International Ltd.,Chemicals,EQ
+NSE,CLEAN,Clean Science and Technology Ltd.,Chemicals,EQ
+NSE,TATACHEM,Tata Chemicals Ltd.,Chemicals,EQ
+NSE,EIDPARRY,EID Parry India Ltd.,Sugar,EQ
+NSE,BALRAMCHIN,Balrampur Chini Mills Ltd.,Sugar,EQ
+NSE,DHAMPURSUG,Dhampur Sugar Mills Ltd.,Sugar,EQ
+NSE,MCX,Multi Commodity Exchange of India Ltd.,Trading,EQ
+NSE,CDSL,Central Depository Services (India) Ltd.,Finance,EQ
+NSE,CAMS,Computer Age Management Services Ltd.,Finance,EQ
+NSE,BSE,BSE Ltd.,Trading,EQ
+NSE,KPITTECH,KPIT Technologies Ltd.,IT - Software,EQ
+NSE,SONACOMS,Sona BLW Precision Forgings Ltd.,Auto Ancillaries,EQ
+NSE,SUVEN,Suven Pharmaceuticals Ltd.,Pharmaceuticals,EQ
+NSE,SOLARA,Solara Active Pharma Sciences Ltd.,Pharmaceuticals,EQ
+NSE,FLUOROCHEM,Gujarat Fluorochemicals Ltd.,Chemicals,EQ
+NSE,ALKYLAMINE,Alkyl Amines Chemicals Ltd.,Chemicals,EQ
+NSE,KPRMILL,KPR Mill Ltd.,Textiles,EQ
+NSE,KAJARIACER,Kajaria Ceramics Ltd.,Construction Materials,EQ
+NSE,CENTURYPLY,Century Plyboards (India) Ltd.,Wood Products,EQ
+NSE,GREENPLY,Greenply Industries Ltd.,Wood Products,EQ
+NSE,NILKAMAL,Nilkamal Ltd.,Plastic Products,EQ
+NSE,SYMPHONY,Symphony Ltd.,Consumer Electronics,EQ
+NSE,BLUESTARCO,Blue Star Ltd.,Consumer Electronics,EQ
+NSE,CARBORUNIV,Carborundum Universal Ltd.,Abrasives,EQ
+NSE,GRINDWELL,Grindwell Norton Ltd.,Abrasives,EQ
+NSE,TIMKEN,Timken India Ltd.,Bearings,EQ
+NSE,SCHAEFFLER,Schaeffler India Ltd.,Bearings,EQ
+NSE,CUMMINSIND,Cummins India Ltd.,Engines,EQ
+NSE,THERMAX,Thermax Ltd.,Engineering,EQ
+NSE,AIAENG,AIA Engineering Ltd.,Engineering,EQ
+NSE,SKFINDIA,SKF India Ltd.,Bearings,EQ
+NSE,CREDITACC,CreditAccess Grameen Ltd.,Finance,EQ
+NSE,UJJIVANSFB,Ujjivan Small Finance Bank Ltd.,Banks,EQ
+NSE,EQUITASBNK,Equitas Small Finance Bank Ltd.,Banks,EQ
+NSE,AUBANK,AU Small Finance Bank Ltd.,Banks,EQ
+NSE,BANDHANBNK,Bandhan Bank Ltd.,Banks,EQ
+NSE,FEDERALBNK,The Federal Bank Ltd.,Banks,EQ
+NSE,RBLBANK,RBL Bank Ltd.,Banks,EQ
+NSE,IDFCFIRSTB,IDFC Ltd.,Finance,EQ
+NSE,IDFCFIRSTB,IDFC First Bank Ltd.,Banks,EQ
+NSE,DELTACORP,Delta Corp Ltd.,Leisure,EQ
+NSE,PVRINOX,PVR INOX Ltd.,Media & Entertainment,EQ
+NSE,ZEEL,Zee Entertainment Enterprises Ltd.,Media & Entertainment,EQ
+NSE,SUNTV,Sun TV Network Ltd.,Media & Entertainment,EQ
+NSE,NETWORK18,Network18 Media & Investments Ltd.,Media & Entertainment,EQ
+NSE,HATHWAY,Hathway Cable & Datacom Ltd.,Telecom - Services,EQ
+NSE,TATACOMM,Tata Communications Ltd.,Telecom - Services,EQ
+NSE,ROUTE,Route Mobile Ltd.,Telecom - Services,EQ
+NSE,TANLA,Tanla Platforms Ltd.,Telecom - Services,EQ
+NSE,HAPPSTMNDS,Happiest Minds Technologies Ltd.,IT - Software,EQ
+NSE,LATENTVIEW,Latent View Analytics Ltd.,IT - Software,EQ
+NSE,ZENTEC,Zen Technologies Ltd.,Defence,EQ
+NSE,BEL,Bharat Electronics Ltd.,Defence,EQ
+NSE,HAL,Hindustan Aeronautics Ltd.,Defence,EQ
+NSE,COCHINSHIP,Cochin Shipyard Ltd.,Defence,EQ
+NSE,MAZDA,Mazagon Dock Shipbuilders Ltd.,Defence,EQ
+NSE,BEML,BEML Ltd.,Heavy Machinery,EQ
+NSE,NETWORK18,Network Ltd.,E-Commerce,EQ
+NSE,DMART,Avenue Supermarts Ltd.,Retail,EQ
+NSE,VMART,V-Mart Retail Ltd.,Retail,EQ
+NSE,APARINDS,Apar Industries Ltd.,Cables,EQ
+NSE,KEI,KEI Industries Ltd.,Cables,EQ
+NSE,FINEORG,Fine Organic Industries Ltd.,Chemicals,EQ
+NSE,ROSSARI,Rossari Biotech Ltd.,Chemicals,EQ
+NSE,VINATIORGA,Vinati Organics Ltd.,Chemicals,EQ
+NSE,REDINGTON,Redington Ltd.,Trading,EQ
+NSE,RRKABEL,RR Kabel Ltd.,Cables,EQ
+NSE,TRITURBINE,Triveni Turbine Ltd.,Engineering,EQ
+NSE,TIINDIA,Tube Investments of India Ltd.,Auto Ancillaries,EQ
+NSE,SUNDRMFAST,Sundram Fasteners Ltd.,Auto Ancillaries,EQ
+NSE,ENDURANCE,Endurance Technologies Ltd.,Auto Ancillaries,EQ
+NSE,ANANDRATHI,Anand Rathi Wealth Ltd.,Finance,EQ
+NSE,MOTILALOFS,Motilal Oswal Financial Services Ltd.,Finance,EQ
+NSE,IIFL,IIFL Finance Ltd.,Finance,EQ
+NSE,ANGELONE,Angel One Ltd.,Finance,EQ
+NSE,HDFCAMC,HDFC Asset Management Company Ltd.,Finance,EQ
+NSE,NAM-INDIA,Nippon Life India Asset Management Ltd.,Finance,EQ
+BSE,500325,Reliance Industries Ltd.,Refineries,EQ
+BSE,532174,ICICI Bank Ltd.,Banks,EQ
+BSE,500696,Hindustan Unilever Ltd.,Diversified FMCG,EQ
+BSE,500112,State Bank of India,Banks,EQ
+BSE,532454,Bharti Airtel Ltd.,Telecom - Services,EQ
+BSE,500875,ITC Ltd.,Diversified FMCG,EQ
+BSE,500247,Kotak Mahindra Bank Ltd.,Banks,EQ
+BSE,500510,Larsen & Toubro Ltd.,Construction,EQ
+BSE,500034,Bajaj Finance Ltd.,Finance,EQ
+BSE,500820,Asian Paints Ltd.,Paints,EQ
+BSE,532500,Maruti Suzuki India Ltd.,Automobiles,EQ
+BSE,507685,Wipro Ltd.,IT - Software,EQ
+BSE,500114,Titan Company Ltd.,Gems Jewellery And Watches,EQ
+BSE,532538,UltraTech Cement Ltd.,Cement,EQ
+BSE,524715,Sun Pharmaceutical Industries Ltd.,Pharmaceuticals,EQ
+BSE,500790,Nestle India Ltd.,Diversified FMCG,EQ
+BSE,532281,HCL Technologies Ltd.,IT - Software,EQ
+BSE,532755,Tech Mahindra Ltd.,IT - Software,EQ
+BSE,500312,Oil & Natural Gas Corporation Ltd.,Oil Exploration,EQ
+BSE,500570,Tata Motors Ltd.,Automobiles,EQ
+BSE,500490,Bajaj Finserv Ltd.,Finance,EQ
+BSE,532898,Power Grid Corporation of India Ltd.,Power Distribution,EQ
+BSE,532555,NTPC Ltd.,Power Generation,EQ
+BSE,500470,Tata Steel Ltd.,Iron & Steel,EQ
+BSE,500228,JSW Steel Ltd.,Iron & Steel,EQ
+BSE,532921,Adani Ports and Special Economic Zone Ltd.,Port & Port services,EQ
+BSE,532488,Divi's Laboratories Ltd.,Pharmaceuticals,EQ
+BSE,500124,Dr. Reddy's Laboratories Ltd.,Pharmaceuticals,EQ
+BSE,500300,Grasim Industries Ltd.,Cement,EQ
+BSE,500825,Britannia Industries Ltd.,Diversified FMCG,EQ
+BSE,500087,Cipla Ltd.,Pharmaceuticals,EQ
+BSE,505200,Eicher Motors Ltd.,Automobiles,EQ
+BSE,500182,Hero MotoCorp Ltd.,Automobiles,EQ
+BSE,532187,IndusInd Bank Ltd.,Banks,EQ
+BSE,533278,Coal India Ltd.,Mining,EQ
+BSE,500387,Shree Cement Ltd.,Cement,EQ
+BSE,500547,Bharat Petroleum Corporation Ltd.,Refineries,EQ
+BSE,530965,Indian Oil Corporation Ltd.,Refineries,EQ
+BSE,500800,Tata Consumer Products Ltd.,Diversified FMCG,EQ
+BSE,500440,Hindalco Industries Ltd.,Aluminium,EQ
+BSE,526299,Apollo Hospitals Enterprise Ltd.,Healthcare,EQ
+BSE,512599,Adani Enterprises Ltd.,Trading,EQ
+BSE,532977,Bajaj Auto Ltd.,Automobiles,EQ
+BSE,540719,SBI Life Insurance Company Ltd.,Insurance,EQ
+BSE,540777,HDFC Life Insurance Company Ltd.,Insurance,EQ
+BSE,500331,Pidilite Industries Ltd.,Chemicals,EQ
